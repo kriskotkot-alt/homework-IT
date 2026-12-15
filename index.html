@@ -1,0 +1,191 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт про природу</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header>
+        <h1>Добро пожаловать на мой сайт</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="photos.html">Фотографии</a>
+        <a href="audio.html">Аудио</a>
+        <a href="video.html">Видео</a>
+    </nav>
+
+    <div class="container">
+        <main>
+            <h2>Главная страница</h2>
+            <p>Добро пожаловать на мой сайт.
+            Здесь представлены фото, аудио и видео.</p>
+
+            <h2>Разделы сайта</h2>
+            <ul>
+                <li><a href="photos.html">Фотографии</a> — просмотр изображений.</li>
+                <li><a href="audio.html">Аудио</a> — прослушивание звуковых файлов.</li>
+                <li><a href="video.html">Видео</a> — просмотр видеоматериалов.</li>
+            </ul>
+        </main>
+
+        <aside>
+            <h2>Информация</h2>
+            <p>Лабораторная работа 6</p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>© 2026 Шигабудинова Кристина.</p>
+    </footer>
+</body>
+</html>
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фотографии</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header><h1>Галерея фотографий</h1><p>Учебный сайт по HTML и CSS</p></header>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="photos.html">Фотографии</a>
+    <a href="audio.html">Аудио</a>
+    <a href="video.html">Видео</a>
+  </nav>
+  <div class="layout">
+    <main><h2>Фотографии</h2><p>Ниже размещены три изображения.</p><img src="images/images-4.jpeg" alt="Горы"><img src="images/images-6.jpeg" alt=""><img src="images/images-5.jpeg" alt="Город"></main>
+
+  <footer>Лабораторная работа 6</footer>
+</body>
+</html>
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Аудио</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header><h1>Аудиостраница</h1><p></p></header>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="photos.html">Фотографии</a>
+    <a href="audio.html">Аудио</a>
+    <a href="video.html">Видео</a>
+  </nav>
+  <div class="layout">
+    <main><h2>Воспроизведение звука</h2><p>Для воспроизведения используется элемент audio.</p><audio class="media" controls><source src="audio/Pi_erre_Bourne_Producer_Tag.wav" type="audio/wav">Ваш браузер не поддерживает аудио.</audio></main>
+    
+  <footer>Лабораторная работа 6</footer>
+</body>
+</html>
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Видео</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header><h1>Видеостраница</h1></header>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="photos.html">Фотографии</a>
+    <a href="audio.html">Аудио</a>
+    <a href="video.html">Видео</a>
+  </nav>
+  <div class="layout">
+    <main><h2>Воспроизведение видео</h2><video class="media" controls><source src="video/215697_medium.mp4" type="video/mp4">Ваш браузер не поддерживает видео.</video></main>
+   
+  <footer>Лабораторная работа 6</footer>
+</body>
+</html>
+html
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+header {
+    background-color: #315b78;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #222;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+nav a:hover {
+    background-color: #315b78;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+main {
+    background-color: white;
+    padding: 25px;
+    flex: 3;
+    min-height: 350px;
+}
+
+aside {
+    background-color: #e0e8ed;
+    padding: 25px;
+    flex: 1;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+}
